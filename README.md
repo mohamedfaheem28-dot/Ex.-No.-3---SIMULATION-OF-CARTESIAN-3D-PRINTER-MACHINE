@@ -1,5 +1,5 @@
 # Ex. No.  - SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE
-### DATE: 
+### DATE: 12-12-26
 
 ## AIM:
 ### To simulate the construction of cartesian 3D printer and to get in-depth knowledge of mechatronics of cartesian 3D printers.
@@ -59,9 +59,15 @@
 ![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/e00b82b4-9aff-400f-9c57-288254dc3cd2)
 
 ## Output:
+<img width="1140" height="677" alt="image" src="https://github.com/user-attachments/assets/92fc7d3e-f14e-4990-abad-b430b60b91b7" />
+<img width="1157" height="707" alt="image" src="https://github.com/user-attachments/assets/ac9275d1-6f5b-4a9a-97d7-681427908dde" />
+<img width="1142" height="612" alt="image" src="https://github.com/user-attachments/assets/c8879b46-9853-463b-bfe6-4f44f5d6b045" />
+<img width="1198" height="726" alt="image" src="https://github.com/user-attachments/assets/1a7e8dc2-ef6e-4f16-8905-79dd83f46efb" />
+<img width="1173" height="817" alt="image" src="https://github.com/user-attachments/assets/38991caf-5082-4ef7-9d7f-8be49c1fea25" />
 
-### Name: 
-### Register Number:
+
+### Name: Mohamad Faheem A
+### Register Number:2607996
 
 ## Result: 
 ### Thus the simulation on construction of cartesian 3D printer is completed & movement of axis along X, Y, & Z has been studied.
